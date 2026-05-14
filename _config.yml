@@ -1,0 +1,5 @@
+title: 심연
+description: 심연 과제 포트폴리오
+theme: minima
+plugins:
+  - jekyll-feed
